@@ -1,6 +1,9 @@
 # Afriansyah
 
-![Workstation profile: Software Developer in Indonesia, using CachyOS Linux, Visual Studio Code, Rust and Dart.](assets/environment.svg)
+<p>
+  <img src="assets/avatar.webp" width="24%" alt="Pixel art portrait of Afriansyah" />
+  <img src="assets/environment.svg" width="74%" alt="Workstation profile: Software Developer in Indonesia, using CachyOS Linux, Visual Studio Code, Rust and Dart." />
+</p>
 
 I build desktop engineering tools and mobile applications. My Rust work includes electrical calculations and simulations; my Flutter projects cover personal finance, housing search and attendance. I also work with embedded systems and IoT.
 
